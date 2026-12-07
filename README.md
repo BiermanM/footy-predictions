@@ -2,35 +2,35 @@
 
 ### Upcoming prediction
 
-**Matchday 14** (12/4/26 - 12/7/26)
+**Matchday 15** (12/11/26 - 12/14/26)
 
-| Home Team  | Away Team | Predicted Result |
-| ---------- | --------- | ---------------- |
-| Bologna    | AS Roma   | 2                |
-| Fiorentina | Cagliari  | X                |
-| Frosinone  | Inter     | 2                |
-| Genoa      | Torino    | X                |
-| Juventus   | Udinese   | 1                |
-| Lazio      | Atalanta  | 1                |
-| AC Milan   | Parma     | 1                |
-| Monza      | Como      | 2                |
-| Napoli     | Lecce     | 1                |
-| Venezia    | Sassuolo  | 2                |
+| Home Team | Away Team  | Predicted Result |
+| --------- | ---------- | ---------------- |
+| Atalanta  | Genoa      | 1                |
+| Cagliari  | Venezia    | 1                |
+| Como      | Bologna    | 1                |
+| Inter     | Torino     | 1                |
+| Juventus  | Monza      | 1                |
+| Lazio     | AS Roma    | 2                |
+| Lecce     | Sassuolo   | X                |
+| Napoli    | AC Milan   | 2                |
+| Parma     | Fiorentina | X                |
+| Udinese   | Frosinone  | 2                |
 
 ### Previous Matchday Results
 
-| Home Team | Away Team  | Predicted Result | Betting Odds          | Official Result | Correct Prediction? |
-| --------- | ---------- | ---------------- | --------------------- | --------------- | ------------------- |
-| Cagliari  | AC Milan   | 2                | +400, +280, **-133**  | 2               | ✅                  |
-| Como      | Juventus   | 1                | **-110**, +250, +340  | 1               | ✅                  |
-| Frosinone | Parma      | 1                | **-256**, +450, +600  | 1               | ✅                  |
-| Inter     | Genoa      | 1                | **-385**, +550, +1100 | 1               | ✅                  |
-| Lecce     | Atalanta   | 2                | +360, +335, **-132**  | 2               | ✅                  |
-| AS Roma   | Monza      | 1                | **-357**, +600, +850  | 1               | ✅                  |
-| Sassuolo  | Napoli     | 2                | +370, +310, -133      | X               | ❌                  |
-| Torino    | Lazio      | 2                | +270, +250, **+110**  | 2               | ✅                  |
-| Udinese   | Fiorentina | 1                | **+270**, +250, +110  | 1               | ✅                  |
-| Venezia   | Bologna    | X                | +220, **+220**, +155  | X               | ✅                  |
+| Home Team  | Away Team | Predicted Result | Betting Odds          | Official Result | Correct Prediction? |
+| ---------- | --------- | ---------------- | --------------------- | --------------- | ------------------- |
+| Bologna    | AS Roma   | 2                | +310, +250, -105      | 1               | ❌                  |
+| Fiorentina | Cagliari  | X                | -141, +280, +425      | 1               | ❌                  |
+| Frosinone  | Inter     | 2                | +490, +425, -204      | X               | ❌                  |
+| Genoa      | Torino    | X                | +130, **+210**, +260  | X               | ✅                  |
+| Juventus   | Udinese   | 1                | **-213**, +320, +700  | 1               | ✅                  |
+| Lazio      | Atalanta  | 1                | -105, +300, +270      | X               | ❌                  |
+| AC Milan   | Parma     | 1                | **-370**, +500, +1000 | 1               | ✅                  |
+| Monza      | Como      | 2                | +600, +375, -213      | 1               | ❌                  |
+| Napoli     | Lecce     | 1                | -286, +460, +800      | 2               | ❌                  |
+| Venezia    | Sassuolo  | 2                | +125, +240, +230      | 1               | ❌                  |
 
 ### Previous Season (2025-2026) Results
 
