@@ -292,22 +292,22 @@ Notes:
 
 ## Matchday 16
 
-#### Accuracy: ? / 10 correct predictions
+#### Accuracy: 3 / 10 correct predictions
 
-#### Betting Result: ?% return
+#### Betting Result: -27.4% return
 
-| Home Team  | Away Team | Predicted Result | Betting Odds | Official Result | Correct Prediction? |
-| ---------- | --------- | ---------------- | ------------ | --------------- | ------------------- |
-| Atalanta   | Napoli    | 1                |              |                 |                     |
-| Fiorentina | Bologna   | 2                |              |                 |                     |
-| Frosinone  | Lazio     | 2                |              |                 |                     |
-| Genoa      | Udinese   | X                |              |                 |                     |
-| Lecce      | Inter     | 2                |              |                 |                     |
-| AC Milan   | Como      | 1                |              |                 |                     |
-| AS Roma    | Juventus  | 1                |              |                 |                     |
-| Sassuolo   | Parma     | 2                |              |                 |                     |
-| Torino     | Cagliari  | X                |              |                 |                     |
-| Venezia    | Monza     | X                |              |                 |                     |
+| Home Team  | Away Team | Predicted Result | Betting Odds          | Official Result | Correct Prediction? |
+| ---------- | --------- | ---------------- | --------------------- | --------------- | ------------------- |
+| Atalanta   | Napoli    | 1                | +150, +280, +170      | X               | ❌                  |
+| Fiorentina | Bologna   | 2                | +104, +250, **+270**  | 2               | ✅                  |
+| Frosinone  | Lazio     | 2                | +190, +309, **+125**  | 2               | ✅                  |
+| Genoa      | Udinese   | X                | +125, +200, +280      | 2               | ❌                  |
+| Lecce      | Inter     | 2                | +1000, +525, **-323** | 2               | ✅                  |
+| AC Milan   | Como      | 1                | +165, +250, +165      | X               | ❌                  |
+| AS Roma    | Juventus  | 1                | +114, +229, +260      | 2               | ❌                  |
+| Sassuolo   | Parma     | 2                | -133, +275, +380      | 1               | ❌                  |
+| Torino     | Cagliari  | X                | +114, +220, +315      | 1               | ❌                  |
+| Venezia    | Monza     | X                | +150, +229, +190      | 2               | ❌                  |
 
 ## Matchday 17
 
@@ -317,16 +317,16 @@ Notes:
 
 | Home Team  | Away Team | Predicted Result | Betting Odds | Official Result | Correct Prediction? |
 | ---------- | --------- | ---------------- | ------------ | --------------- | ------------------- |
-| Bologna    | Juventus  |                  |              |                 |                     |
-| Cagliari   | Genoa     |                  |              |                 |                     |
-| Como       | Lecce     |                  |              |                 |                     |
-| Fiorentina | Lazio     |                  |              |                 |                     |
-| Inter      | Sassuolo  |                  |              |                 |                     |
-| Monza      | AC Milan  |                  |              |                 |                     |
-| Parma      | Napoli    |                  |              |                 |                     |
-| AS Roma    | Frosinone |                  |              |                 |                     |
-| Torino     | Venezia   |                  |              |                 |                     |
-| Udinese    | Atalanta  |                  |              |                 |                     |
+| Bologna    | Juventus  | 2                |              |                 |                     |
+| Cagliari   | Genoa     | X                |              |                 |                     |
+| Como       | Lecce     | 1                |              |                 |                     |
+| Fiorentina | Lazio     | 2                |              |                 |                     |
+| Inter      | Sassuolo  | 1                |              |                 |                     |
+| Monza      | AC Milan  | 2                |              |                 |                     |
+| Parma      | Napoli    | 2                |              |                 |                     |
+| AS Roma    | Frosinone | 1                |              |                 |                     |
+| Torino     | Venezia   | 1                |              |                 |                     |
+| Udinese    | Atalanta  | X                |              |                 |                     |
 
 ## Matchday 18
 
